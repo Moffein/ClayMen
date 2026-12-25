@@ -55,7 +55,7 @@ namespace ClayMen
 
             //parse removeImps
             impRemoveStages = new string(impRemoveStages.ToCharArray().Where(c => !System.Char.IsWhiteSpace(c)).ToArray());
-            string[] splitimpRemoveStages = stages.Split(',');
+            string[] splitimpRemoveStages = impRemoveStages.Split(',');
             foreach (string str in splitimpRemoveStages)
             {
                 string[] current = str.Split('-');  //in case people try to use the Stage List format
